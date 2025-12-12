@@ -9,7 +9,7 @@ SQ = WIDTH // 8
 BOARD_TOP = 80
 
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Chess - VS Friend")
+pygame.display.set_caption("Catur biasa")
 FONT = pygame.font.SysFont(None, 28)
 BIG = pygame.font.SysFont(None, 48)
 
@@ -35,7 +35,7 @@ for p in PIECES:
 
 # Menu items (simple)
 MENU_FONT = pygame.font.SysFont(None, 56)
-menu_items = ["Vs Friend", "Vs AI (Soon)", "Exit"]
+menu_items = ["Vs Friend", "Vs AI (Kapan-kapan)", "Exit"]
 menu_selected = 0
 
 def draw_main_menu():
